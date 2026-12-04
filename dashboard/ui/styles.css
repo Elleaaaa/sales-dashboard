@@ -56,7 +56,7 @@ header[data-testid="stHeader"] {
 .st-key-sticky_header {
     position: fixed !important;
     top: 3.5rem !important;
-    left: 21rem !important;
+    left: 2rem !important;
     right: 2rem !important;
     width: auto !important;
     z-index: 1001 !important;
@@ -82,6 +82,17 @@ header[data-testid="stHeader"] {
 
 .st-key-sticky_header [data-testid="stVerticalBlock"] {
     gap: 0.5rem !important;
+}
+
+/* Streamlit moves the main area when the sidebar is open. */
+body:has([data-testid="stSidebar"][data-collapsed="false"])
+.st-key-sticky_header {
+    left: 21rem !important;
+}
+
+body:has([data-testid="stSidebar"][data-collapsed="true"])
+.st-key-sticky_header {
+    left: 2rem !important;
 }
 
 /* =====================================================

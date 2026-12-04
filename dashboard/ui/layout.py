@@ -1,4 +1,5 @@
 """Sidebar, sticky header, global date filter and the empty-upload screen."""
+
 from __future__ import annotations
 
 from datetime import date
@@ -45,12 +46,13 @@ def render_sticky_header(min_date: date, max_date: date) -> tuple[date, date]:
         with header_col:
             st.title(APP_TITLE)
         with filter_col:
-            label_col, input_col = st.columns(
-                [1, 2.5], vertical_alignment="center", gap="small"
-            )
-            with label_col:
+            with st.container(
+                horizontal=True,
+                horizontal_alignment="right",
+                vertical_alignment="center",
+                gap="small",
+            ):
                 st.markdown("**📅 Date Filter**")
-            with input_col:
                 selected = st.date_input(
                     "Select Date Range",
                     value=(min_date, max_date),
@@ -58,6 +60,7 @@ def render_sticky_header(min_date: date, max_date: date) -> tuple[date, date]:
                     max_value=max_date,
                     label_visibility="collapsed",
                     key=state.DATE_KEY,
+                    width=240,
                 )
     return resolve_date_range(selected, min_date, max_date)
 

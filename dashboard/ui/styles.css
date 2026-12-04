@@ -77,7 +77,11 @@ header[data-testid="stHeader"] {
 .st-key-sticky_header [data-testid="stDateInput"] {
     max-width: 240px !important;
     width: 100% !important;
-    margin-left: auto !important;
+    margin-left: 0 !important;
+}
+
+.st-key-sticky_header [data-testid="stMarkdownContainer"] p {
+    white-space: nowrap;
 }
 
 .st-key-sticky_header [data-testid="stVerticalBlock"] {

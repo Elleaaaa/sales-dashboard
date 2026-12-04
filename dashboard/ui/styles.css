@@ -31,11 +31,17 @@ h1, h2, h3 {
 }
 
 div[data-testid="stTabs"] button {
-    color: #CBD5E1;
+    color: #CBD5E1 !important;
 }
 
-div[data-testid="stTabs"] button[aria-selected="true"] {
-    color: #60A5FA;
+div[data-testid="stTabs"] button[aria-selected="false"],
+div[data-testid="stTabs"] button[aria-selected="false"] * {
+    color: #CBD5E1 !important;
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"],
+div[data-testid="stTabs"] button[aria-selected="true"] * {
+    color: #60A5FA !important;
 }
 
 /* =====================================================

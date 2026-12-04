@@ -1,0 +1,120 @@
+/* =====================================================
+   MAIN THEME
+===================================================== */
+
+.stApp {
+    background-color: #0B1120;
+    color: #E5E7EB;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+[data-testid="stMetric"] {
+    background-color: #172033;
+    border: 1px solid #263449;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #9CA3AF;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F9FAFB;
+}
+
+h1, h2, h3 {
+    color: #F9FAFB;
+}
+
+div[data-testid="stTabs"] button {
+    color: #CBD5E1;
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"] {
+    color: #60A5FA;
+}
+
+/* =====================================================
+   STREAMLIT NATIVE HEADER
+===================================================== */
+
+header[data-testid="stHeader"] {
+    position: fixed !important;
+    top: 0 !important;
+    z-index: 1002 !important;
+    background-color: #0B1120 !important;
+}
+
+/* =====================================================
+   STICKY DASHBOARD HEADER
+===================================================== */
+
+.st-key-sticky_header {
+    position: fixed !important;
+    top: 3.5rem !important;
+    left: 21rem !important;
+    right: 2rem !important;
+    width: auto !important;
+    z-index: 1001 !important;
+    background-color: #0B1120 !important;
+    padding: 12px 20px !important;
+    border-bottom: 1px solid #263449;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box !important;
+}
+
+.st-key-sticky_header h1 {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+    font-size: 2rem !important;
+}
+
+.st-key-sticky_header [data-testid="stDateInput"] {
+    max-width: 240px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+}
+
+.st-key-sticky_header [data-testid="stVerticalBlock"] {
+    gap: 0.5rem !important;
+}
+
+/* =====================================================
+   RESERVE SPACE BELOW THE FIXED HEADER
+===================================================== */
+
+section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"],
+.main .block-container {
+    padding-top: 12rem !important;
+    padding-bottom: 2rem !important;
+}
+
+/* =====================================================
+   RESPONSIVE LAYOUT
+===================================================== */
+
+@media (max-width: 768px) {
+    .st-key-sticky_header {
+        left: 0.5rem !important;
+        right: 0.5rem !important;
+        padding: 10px !important;
+    }
+
+    .st-key-sticky_header h1 {
+        font-size: 1.4rem !important;
+    }
+
+    .st-key-sticky_header [data-testid="stDateInput"] {
+        max-width: 100% !important;
+    }
+
+    section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding-top: 13rem !important;
+    }
+}
